@@ -7,4 +7,4 @@ Groupe :
 le groupe est composé d'un adminsys (alexandre), d'un dév (Frédéric) et d'un testeur (Sofiene)
 
 Application : 
-Choix de l'application ; application de présence
+Choix de l'application : application de présence
