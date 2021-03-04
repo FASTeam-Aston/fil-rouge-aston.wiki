@@ -1,1 +1,1 @@
-![User Story Map AreYouHere](https://drive.google.com/file/d/1hFKA7weYpU3PoCUzcay1ORDv1be4Rd_j/view?usp=sharing)
+![User Story Map AreYouHere](https://github.com/FASTeam-Aston/fil-rouge-aston/blob/main/wiki/images/USM_projet_AreYouHere.jpg)
