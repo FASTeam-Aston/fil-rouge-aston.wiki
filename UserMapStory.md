@@ -1,1 +1,1 @@
-![User Story Map AreYouHere](https://astonecole-my.sharepoint.com/:i:/g/personal/alexandre_deresnes_social_aston-ecole_com/EdL-qvaIILxDkFJhVUmnE4EBz1OBv6WjagEjF1MkFesovw?e=j3zJ1p)
+<iframe width="768" height="432" src="https://miro.com/app/embed/o9J_lSDIyKM=/?pres=1&frameId=3074457355039616806" frameBorder="0" scrolling="no" allowFullScreen></iframe>
