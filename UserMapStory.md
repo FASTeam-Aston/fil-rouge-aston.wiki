@@ -1,1 +1,1 @@
-en attente image
+![User Story Map AreYouHere](https://astonecole-my.sharepoint.com/:i:/g/personal/alexandre_deresnes_social_aston-ecole_com/EdL-qvaIILxDkFJhVUmnE4EBz1OBv6WjagEjF1MkFesovw?e=j3zJ1p)
