@@ -29,8 +29,3 @@ user : sof  - password : iQGQjixZbX394672
 `python3 --version`
 --> Python 3.8.5
 
-### Install Flask
-`pip install Flask`
-
-### Install vitualenv
-`sudo apt-get install python-virtualenv`
